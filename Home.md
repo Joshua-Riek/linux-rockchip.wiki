@@ -5,7 +5,7 @@
 
 ## Ubuntu 24.04 LTS
 - Source code: [`noble`](https://github.com/Joshua-Riek/linux-rockchip/tree/noble)
-- Rockchip SDK: [`linux-6.1-stan-rkr3`](https://github.com/armbian/linux-rockchip/releases/tag/linux-6.1-stan-rkr3)
+- Rockchip SDK release: [`linux-6.1-stan-rkr3`](https://github.com/armbian/linux-rockchip/releases/tag/linux-6.1-stan-rkr3)
 
 ## Ubuntu 24.10
 - Source code: [`oracular`](https://github.com/Joshua-Riek/linux-rockchip/tree/oracular)
