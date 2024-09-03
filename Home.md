@@ -9,4 +9,4 @@
 
 ## Ubuntu 24.10
 - Source code: [`oracular`](https://github.com/Joshua-Riek/linux-rockchip/tree/oracular)
-- Linux kernel release: [`v6.11-rc6`](https://github.com/torvalds/linux/releases/tag/v6.11-rc6)
+- Linux kernel release: [`6.11-rc6`](https://github.com/torvalds/linux/releases/tag/v6.11-rc6)
