@@ -16,6 +16,34 @@ This output provides important information about the kernel:
    - .25 upload number for this kernel
    - -rockchip is kernel flavor parameter indicating optimizations for Rockchip hardware
 
+# Obtaining the kernel sources for an Ubuntu release using git
+The source for each release is maintained in its own git repository on Launchpad.
+
+The git repository is listed in the Vcs-Git: header in the source package and is of the following form:
+
+> `https://github.com/Joshua-Riek/linux-rockchip/tree/<series>`
+
+For example, the standard Jammy kernel is available at:
+
+> `https://github.com/Joshua-Riek/linux-rockchip/tree/jammy`
+
+There is a tree for each of the currently supported releases as well as any open development and upcoming releases. For example:
+
+<table>
+  <tr>
+    <td>jammy</td>
+    <td>https://github.com/Joshua-Riek/linux-rockchip/tree/jammy</td>
+  </tr>
+  <tr>
+    <td>noble</td>
+    <td>https://github.com/Joshua-Riek/linux-rockchip/tree/noble</td>
+  </tr>
+  <tr>
+    <td>oracular</td>
+    <td>https://github.com/Joshua-Riek/linux-rockchip/tree/oracular</td>
+  </tr>
+</table>
+
 # Modifying the kernel configuration
 
 The build process uses a kernel configuration located at `debian.rockchip/config/config.common.ubuntu` in the kernel source tree. 
@@ -36,20 +64,3 @@ fakeroot debian/rules clean binary-headers binary-rockchip do_mainline_build=tru
 
 If the build is successful, several .deb binary package files will be produced in the directory above the build root directory.
 
-# Kernel and OS releases
-
-Some platforms exhibit a vast delta to the primary kernel code base. It is common for this delta to change platform-agnostic code in ways which create risk for other platforms and are not yet accepted upstream. In these cases it is desirable to create a separate kernel for this platform to contain the risk.
-
-where a specific platform requires patches that are not currently applicable to the primary kernels
-
-## Ubuntu 22.04 LTS
-- Source code: [`jammy`](https://github.com/Joshua-Riek/linux-rockchip/tree/jammy)
-- Rockchip SDK release: [`linux-5.10-gen-rkr8`](https://github.com/Joshua-Riek/rockchip-kernel/releases/tag/linux-5.10-gen-rkr8)
-
-## Ubuntu 24.04 LTS
-- Source code: [`noble`](https://github.com/Joshua-Riek/linux-rockchip/tree/noble)
-- Rockchip SDK release: [`linux-6.1-stan-rkr3`](https://github.com/armbian/linux-rockchip/releases/tag/linux-6.1-stan-rkr3)
-
-## Ubuntu 24.10
-- Source code: [`oracular`](https://github.com/Joshua-Riek/linux-rockchip/tree/oracular)
-- Linux kernel release: [`6.11`](https://github.com/torvalds/linux/releases/tag/v6.11)
