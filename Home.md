@@ -18,9 +18,9 @@ This output provides important information about the kernel:
 
 # Modifying the kernel configuration
 
-This step can be skipped if no configuration changes are wanted.
+The build process uses a kernel configuration located at `debian.rockchip/config/config.common.ubuntu` in the kernel source tree. 
 
-The build process uses a kernel configuration located at `debian.rockchip/config/config.common.ubuntu` in the kernel source tree. In order to make your kernel "newer" than the stock Ubuntu kernel from which you are based, you should add a local version modifier. Add something like "+test1" to the end of the first version number in the `debian.rockchip/changelog` file, before building. This will help identify your kernel when running as it also appears in uname -a. Note that when a new Ubuntu kernel is released that will be newer than your kernel (which needs regenerating), so care is needed when upgrading.
+In order to make your kernel "newer" than the stock Ubuntu kernel from which you are based, you should add a local version modifier. Add something like "+test1" to the end of the first version number in the `debian.rockchip/changelog` file, before building. This will help identify your kernel when running as it also appears in uname -a. Note that when a new Ubuntu kernel is released that will be newer than your kernel (which needs regenerating), so care is needed when upgrading.
 
 # Building the kernel
 Building the kernel is quite easy. Change your working directory to the root of the kernel source tree and then type the following commands:
