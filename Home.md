@@ -16,7 +16,7 @@ This output provides important information about the kernel:
    - .25 upload number for this kernel
    - -rockchip is kernel flavor parameter indicating optimizations for Rockchip hardware
 
-# Obtaining the kernel sources for an Ubuntu release using git
+# Obtaining the kernel sources
 The source for each release is maintained in its own git repository on Launchpad.
 
 The git repository is listed in the Vcs-Git: header in the source package and is of the following form:
